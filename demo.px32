@@ -1,0 +1,9 @@
+# sumuxVM — Programme de démonstration PX32
+_start:
+    lui   r1, 0x0000
+    addi  r1, r1, 0x0100
+    addi  r2, r0, 0x00FF
+    pix   r1, r2
+    uart  r2
+    sys   1
+    halt
